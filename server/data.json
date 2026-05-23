@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "id": "post_1779548253913",
+      "authorName": "Christian Orlan Motas",
+      "authorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=256",
+      "content": "",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600",
+      "videoUrl": null,
+      "timestamp": "2026-05-23T22:57:33.913",
+      "likes": [
+        "Christian Orlan Motas"
+      ],
+      "comments": []
+    }
+  ],
+  "chatMessages": [],
+  "partner1Mood": {
+    "userName": "Christian Orlan Motas",
+    "emoji": "💼",
+    "note": "",
+    "timestamp": "2026-05-23T23:20:53.291"
+  },
+  "partner2Mood": {
+    "userName": "Rogelyn Nepa",
+    "emoji": "🥺",
+    "note": "Waiting for my love 💑",
+    "timestamp": "2026-05-23T14:23:09.577Z"
+  },
+  "stickyNotes": [],
+  "coupleProfile": {
+    "partner1Name": "Christian Orlan Motas",
+    "partner2Name": "Rogelyn Nepa",
+    "partner1Avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=256",
+    "partner2Avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=256",
+    "anniversaryDate": "2025-08-23T00:00:00.000Z",
+    "password": "password123"
+  }
+}
